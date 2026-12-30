@@ -10,4 +10,5 @@ yarn-debug.log*
 yarn-error.log*
 
 # Arquivos de IDE
-.vscode.npmrc
+.vscode
+.npmrc
